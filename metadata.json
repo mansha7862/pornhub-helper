@@ -1,0 +1,6 @@
+{
+  "name": "Creator Track",
+  "description": "Track your favorite star creators, stay updated on recent video uploads, and receive polished notifications in real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
